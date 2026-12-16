@@ -1,78 +1,33 @@
-# AymenCode
+# Healthcare Question Answering – Yes / No / Maybe
 
-AymenCode is a clean, browser-based code assistant interface that lets users enter a programming problem or coding prompt and view the generated solution in a dedicated results panel.
+## 1. Task Description
 
-The interface is designed to receive input from JavaScript and send it to a custom-trained model hosted on Hugging Face. The model response can then be displayed directly in the browser.
+This project focuses on healthcare question answering. Given a medical question and its associated context, the model analyzes the provided information and predicts one of three possible answers:
 
-## Web APP URL 
+- **Yes** – The context supports a positive answer.
+- **No** – The context supports a negative answer.
+- **Maybe** – The context does not provide sufficient or conclusive information to determine a definite answer.
 
-**Deployed web application:** [Try_app_here](https://python-problem-solver.netlify.app/)
+The objective is to evaluate the model's ability to understand medical questions, interpret contextual information, and produce an appropriate answer based on the available evidence.
 
+## 2. 5 Examples with before / after
 
-## Features
+|index|question|context|final\_decision|before|after|
+|---|---|---|---|---|---|
+|726|Informed consent for total hip arthroplasty: does a written information sheet improve recall by patients?|To ascertain whether a written information sheet is acceptable to patients and improves recall of the consent interview\. Prospective randomised controlled study using questionnaires, comparing a group of patients given information in a written sheet with appropriate explanation to a group given verbal information alone\. A specialist orthopaedic surgery unit\. The test group was 126 patients undergoing revision or primary total hip arthroplasty; 65 patients were given information verbally, 61 patients were given written information\. Patients' recall of information given, tested with a questionnaire completed on admission \(mean of 18 days later\)\. The patients receiving written information scored significantly higher \(48% correct answers\) than the patients receiving verbal information \(38% correct answers\)\.|yes|yes|yes|
+|969|Are opioid dependence and methadone maintenance treatment \(MMT\) documented in the medical record?|Opioid-dependent patients often have co-occurring chronic illnesses requiring medications that interact with methadone\. Methadone maintenance treatment \(MMT\) is typically provided separately from medical care\. Hence, coordination of medical care and substance use treatment is important to preserve patient safety\. To identify potential safety risks among MMT patients engaged in medical care by evaluating the frequency that opioid dependence and MMT documentation are missing in medical records and characterizing potential medication-methadone interactions\. Among patients from a methadone clinic who received primary care from an affiliated, but separate, medical center, we reviewed electronic medical records for documentation of methadone, opioid dependence, and potential drug-methadone interactions\. The proportions of medical records without opioid dependence and methadone documentation were estimated and potential medication-methadone interactions were identified\. Among the study subjects \(n = 84\), opioid dependence documentation was missing from the medical record in 30% \(95% CI, 20%-41%\) and MMT documentation was missing from either the last primary care note or the last hospital discharge summary in 11% \(95% CI, 5%-19%\)\. Sixty-nine percent of the study subjects had at least 1 medication that potentially interacted with methadone; 19% had 3 or more potentially interacting medications\.|maybe|yes|no|
+|631|Are virtual planning and guided surgery for head and neck reconstruction economically viable?|Virtual planning and guided surgery with or without prebent or milled plates are becoming more and more common for mandibular reconstruction with fibular free flaps \(FFFs\)\. Although this excellent surgical option is being used more widely, the question of the additional cost of planning and cutting-guide production has to be discussed\. In capped payment systems such additional costs have to be offset by other savings if there are no special provisions for extra funding\. Our study was designed to determine whether using virtual planning and guided surgery resulted in time saved during surgery and whether this time gain resulted in self-funding of such planning through the time saved\. All consecutive cases of FFF surgery were evaluated during a 2-year period\. Institutional data were used to determine the price of 1 minute of operative time\. The time for fibula molding, plate adaptation, and insetting was recorded\. During the defined period, we performed 20 mandibular reconstructions using FFFs, 9 with virtual planning and guided surgery and 11 freehand cases\. One minute of operative time was calculated to cost US $47\.50\. Multiplying this number by the time saved, we found that the additional cost of virtual planning was reduced from US $5,098 to US $1,231\.50 with a prebent plate and from US $6,980 to US $3,113\.50 for a milled plate\.|yes|yes|yes|
+|221|Does the use of atypical antipsychotics as adjunctive therapy in depression result in cost savings?|Several atypical antipsychotics \(AAPs\) are used as second-line agents for treatment resistant depression\. AAPs can be expensive compared to other treatment options and can cause several side effects\. To estimate healthcare costs and utilization of AAPs compared to other second-line agents\. Observational study using Medicaid claims data \(2006-2011\)\. Subjects were depression-diagnosed adult members with at least two prescriptions of antidepressant medications followed by a second-line agent\. Gamma generalized linear models \(GLM\) produced estimates of the difference in mean expenditures among treatment groups after adjusting for individual baseline characteristics using propensity scores\. Negative binomial models produced estimates of the difference in number of hospitalizations and emergency department \(ED\) visits\. A total of 3910 members received second-line treatment\. Treatment groups were AAPs \(n = 2211\), augmentation agents other than AAPs \(n = 1008\), and antidepressant switching \(n = 691\)\. AAPs resulted in higher mean adjusted pharmacy costs and higher mean adjusted total mental health-related costs\. Mean adjusted total healthcare costs and number of inpatient and ED visits were not different among treatments\.|no|no|no|
+|705|Is late-night salivary cortisol a better screening test for possible cortisol excess than standard screening tests in obese patients with Type 2 diabetes?|Forty obese patients with T2DM without clinical features of Cushing's syndrome were recruited\. Plasma, urinary and salivary cortisol were measured directly by an enzyme-linked immunosorbent assay using monoclonal antibodies\. The specificities of the three tests using various cutoffs were calculated and compared, employing the assumption that none of the patients had hypercortisolism\. The patients had a mean age and BMI of 56 years \(range 31-75\) and 37 kg/m² \(31-56\) respectively\. All 40 provided late-night salivary cortisol samples\. Thirty-eight patients completed all three tests\. Two patients only completed two screening tests\. The specificities of late-night salivary cortisol \(cutoff 10 nmol/L\), 24hr UFC \(400 nmol\) and 1mg DST \(50 nmol/L\) were 70% \(95% CI 53-83%\), 90% \(76-97%\) and 72% \(55-85%\) respectively\. The specificity of late-night salivary cortisol was significantly less than 24 hr UFC \(P=0\.039\) but not 1mg DST \(P\>0\.99\)\.|no|yes|yes|
+## 3. Live Demo
 
-- Prompt input area
-- Dedicated solution output panel
-- JavaScript-ready integration for sending user input to a Hugging Face model
-- Responsive layout for desktop and mobile devices
-- Dark, modern interface with accessible focus states
-- Support for multiline prompts and code blocks
-- Preserved line breaks in generated solutions
+- **Google Colab:** [Open the notebook](https://colab.research.google.com/drive/1kxexMyhKmLS5tTgwpsc--FZKC6ToyPg-#scrollTo=ViRqbz27_zbH)
 
-## Hugging Face Integration
-
-This project is ready to be connected to a trained model hosted in a Hugging Face profile. The intended integration flow is:
-
-1. Capture the text entered in the textarea.
-2. Send the text to the Hugging Face model endpoint using JavaScript.
-3. Receive the model's generated solution.
-4. Render the returned text in the solution panel.
-
-Example request structure:
-
-```javascript
-const prompt = document.querySelector("textarea").value;
-
-const response = await fetch("YOUR_HUGGING_FACE_API_URL", {
-    method: "POST",
-    headers: {
-        "Content-Type": "application/json",
-        "Authorization": "Bearer YOUR_HUGGING_FACE_TOKEN"
-    },
-    body: JSON.stringify({
-        inputs: prompt
-    })
-});
-
-const result = await response.json();
-```
-
-Do not expose your Hugging Face API token in public frontend code. Use a serverless function or backend proxy for production deployments.
-
-## Technologies
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Hugging Face Inference API
-
-## Project Structure
-
-```text
-├── index.html
-├── style.css
-├── main.js
-└── README.md
-```
-
-## Running Locally
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/Akchiche-Mohamed-Aymen/gen-ai-pw.git
-cd gen-ai-pw
-```
-
-2. Open `index.html` directly in a browser, or run a local server:
-
+## 4. How to Run
+1. Open the [Google Colab notebook](https://colab.research.google.com/drive/1kxexMyhKmLS5tTgwpsc--FZKC6ToyPg-#scrollTo=ViRqbz27_zbH).
+2. Make a copy of the notebook in your Google Drive.
+3. Select the appropriate runtime (GPU if required).
+4. Execute the notebook cells in order.
+5. Open the gradio interface in your own browser
+6. Provide a medical question and its context.
+7. Observe the model's prediction: **Yes, No, or Maybe**.
