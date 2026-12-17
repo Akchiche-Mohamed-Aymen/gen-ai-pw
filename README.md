@@ -1,7 +1,6 @@
 # Healthcare Question Answering – Yes / No / Maybe
 
 ## 1. Task Description
-
 This project focuses on healthcare question answering. Given a medical question and its associated context, the model analyzes the provided information and predicts one of three possible answers:
 
 - **Yes** – The context supports a positive answer.
@@ -9,8 +8,9 @@ This project focuses on healthcare question answering. Given a medical question 
 - **Maybe** – The context does not provide sufficient or conclusive information to determine a definite answer.
 
 The objective is to evaluate the model's ability to understand medical questions, interpret contextual information, and produce an appropriate answer based on the available evidence.
-
-## 2. 5 Examples with before / after
+## 2. Live Demo
+https://github.com/user-attachments/assets/82eb4705-d086-494c-b523-88c6075eb537
+## 3. Examples with before / after (5 samples)
 
 |index|question|context|final\_decision|before|after|
 |---|---|---|---|---|---|
@@ -19,11 +19,11 @@ The objective is to evaluate the model's ability to understand medical questions
 |631|Are virtual planning and guided surgery for head and neck reconstruction economically viable?|Virtual planning and guided surgery with or without prebent or milled plates are becoming more and more common for mandibular reconstruction with fibular free flaps \(FFFs\)\. Although this excellent surgical option is being used more widely, the question of the additional cost of planning and cutting-guide production has to be discussed\. In capped payment systems such additional costs have to be offset by other savings if there are no special provisions for extra funding\. Our study was designed to determine whether using virtual planning and guided surgery resulted in time saved during surgery and whether this time gain resulted in self-funding of such planning through the time saved\. All consecutive cases of FFF surgery were evaluated during a 2-year period\. Institutional data were used to determine the price of 1 minute of operative time\. The time for fibula molding, plate adaptation, and insetting was recorded\. During the defined period, we performed 20 mandibular reconstructions using FFFs, 9 with virtual planning and guided surgery and 11 freehand cases\. One minute of operative time was calculated to cost US $47\.50\. Multiplying this number by the time saved, we found that the additional cost of virtual planning was reduced from US $5,098 to US $1,231\.50 with a prebent plate and from US $6,980 to US $3,113\.50 for a milled plate\.|yes|yes|yes|
 |221|Does the use of atypical antipsychotics as adjunctive therapy in depression result in cost savings?|Several atypical antipsychotics \(AAPs\) are used as second-line agents for treatment resistant depression\. AAPs can be expensive compared to other treatment options and can cause several side effects\. To estimate healthcare costs and utilization of AAPs compared to other second-line agents\. Observational study using Medicaid claims data \(2006-2011\)\. Subjects were depression-diagnosed adult members with at least two prescriptions of antidepressant medications followed by a second-line agent\. Gamma generalized linear models \(GLM\) produced estimates of the difference in mean expenditures among treatment groups after adjusting for individual baseline characteristics using propensity scores\. Negative binomial models produced estimates of the difference in number of hospitalizations and emergency department \(ED\) visits\. A total of 3910 members received second-line treatment\. Treatment groups were AAPs \(n = 2211\), augmentation agents other than AAPs \(n = 1008\), and antidepressant switching \(n = 691\)\. AAPs resulted in higher mean adjusted pharmacy costs and higher mean adjusted total mental health-related costs\. Mean adjusted total healthcare costs and number of inpatient and ED visits were not different among treatments\.|no|no|no|
 |705|Is late-night salivary cortisol a better screening test for possible cortisol excess than standard screening tests in obese patients with Type 2 diabetes?|Forty obese patients with T2DM without clinical features of Cushing's syndrome were recruited\. Plasma, urinary and salivary cortisol were measured directly by an enzyme-linked immunosorbent assay using monoclonal antibodies\. The specificities of the three tests using various cutoffs were calculated and compared, employing the assumption that none of the patients had hypercortisolism\. The patients had a mean age and BMI of 56 years \(range 31-75\) and 37 kg/m² \(31-56\) respectively\. All 40 provided late-night salivary cortisol samples\. Thirty-eight patients completed all three tests\. Two patients only completed two screening tests\. The specificities of late-night salivary cortisol \(cutoff 10 nmol/L\), 24hr UFC \(400 nmol\) and 1mg DST \(50 nmol/L\) were 70% \(95% CI 53-83%\), 90% \(76-97%\) and 72% \(55-85%\) respectively\. The specificity of late-night salivary cortisol was significantly less than 24 hr UFC \(P=0\.039\) but not 1mg DST \(P\>0\.99\)\.|no|yes|yes|
-## 3. Live Demo
+## 4. Live Demo
 
 - **Google Colab:** [Open the notebook](https://colab.research.google.com/drive/1kxexMyhKmLS5tTgwpsc--FZKC6ToyPg-#scrollTo=ViRqbz27_zbH)
 
-## 4. How to Run
+## 5. How to Run
 1. Open the [Google Colab notebook](https://colab.research.google.com/drive/1kxexMyhKmLS5tTgwpsc--FZKC6ToyPg-#scrollTo=ViRqbz27_zbH).
 2. Make a copy of the notebook in your Google Drive.
 3. Select the appropriate runtime (GPU if required).
